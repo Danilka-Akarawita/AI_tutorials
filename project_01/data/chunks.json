@@ -1,0 +1,32 @@
+[
+  {
+    "source_file": "company_policy_handbook.pdf",
+    "page": 1,
+    "chunk_id": "company_policy_handbook.pdf:p1:c0",
+    "text": "Company Policy Handbook Version 1.0 This handbook outlines policies for expenses, travel, PTO, payroll, and security compliance."
+  },
+  {
+    "source_file": "company_policy_handbook.pdf",
+    "page": 2,
+    "chunk_id": "company_policy_handbook.pdf:p2:c0",
+    "text": "Expense Policy  Client meals are reimbursable up to $75 per person.  Alcohol is not reimbursable under any circumstances.  Receipts are required for expenses above $25.  Foreign currency expenses must be converted to USD using the approved monthly rate published by Finance.  Expenses must be submitted within 30 days of the transaction date."
+  },
+  {
+    "source_file": "company_policy_handbook.pdf",
+    "page": 3,
+    "chunk_id": "company_policy_handbook.pdf:p3:c0",
+    "text": "Travel Policy  Economy class must be booked for flights under 6 hours.  Business class requires VP approval.  Hotel bookings must not exceed the approved city rate cap.  Travel must be booked at least 14 days in advance unless emergency travel is approved."
+  },
+  {
+    "source_file": "company_policy_handbook.pdf",
+    "page": 4,
+    "chunk_id": "company_policy_handbook.pdf:p4:c0",
+    "text": "Paid Time Off (PTO) Policy  Employees accrue 1.5 days of PTO per month.  Maximum PTO accrual per year is 18 days.  Unused PTO may carry over up to 5 days into the next year.  PTO requests require manager approval."
+  },
+  {
+    "source_file": "company_policy_handbook.pdf",
+    "page": 5,
+    "chunk_id": "company_policy_handbook.pdf:p5:c0",
+    "text": "Security Policy  Lost or stolen company devices must be reported within 24 hours.  Multi-factor authentication is required for all company systems.  Company data must not be stored in personal cloud storage accounts."
+  }
+]

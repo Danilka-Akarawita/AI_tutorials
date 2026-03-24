@@ -1,0 +1,12 @@
+dspy-ai
+python-dotenv
+openai
+numpy
+faiss-cpu
+pypdf
+scikit-learn
+pydantic
+litellm
+sentence-transformers
+google-genai
+google-adk

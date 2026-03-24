@@ -1,0 +1,36 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Virtual environments
+.env
+.venv/
+venv/
+env/
+ENV/
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Project specific data files
+# If you want to track some files in data/, you can remove them from here
+# or use `!data/my_file.csv` to exempt them.
+*/data/kb_chunks.json
+*/data/kb_index.faiss
+*/data/final_report.txt
+
+# Log files
+*.log
